@@ -1,0 +1,20 @@
+C:\Users\power\source\repos\sorting numbers game\sorting numbers game\bin\Debug\sorting numbers game.exe.config
+C:\Users\power\source\repos\sorting numbers game\sorting numbers game\bin\Debug\sorting numbers game.exe
+C:\Users\power\source\repos\sorting numbers game\sorting numbers game\bin\Debug\sorting numbers game.pdb
+C:\Users\power\source\repos\sorting numbers game\sorting numbers game\obj\Debug\sorting numbers game.csproj.AssemblyReference.cache
+C:\Users\power\source\repos\sorting numbers game\sorting numbers game\obj\Debug\sorting_numbers_game.Form1.resources
+C:\Users\power\source\repos\sorting numbers game\sorting numbers game\obj\Debug\sorting_numbers_game.Properties.Resources.resources
+C:\Users\power\source\repos\sorting numbers game\sorting numbers game\obj\Debug\sorting numbers game.csproj.GenerateResource.cache
+C:\Users\power\source\repos\sorting numbers game\sorting numbers game\obj\Debug\sorting numbers game.csproj.CoreCompileInputs.cache
+C:\Users\power\source\repos\sorting numbers game\sorting numbers game\obj\Debug\sorting numbers game.exe
+C:\Users\power\source\repos\sorting numbers game\sorting numbers game\obj\Debug\sorting numbers game.pdb
+C:\Users\IT STORE\Downloads\.net projects\sorting numbers game\sorting numbers game\bin\Debug\sorting numbers game.exe.config
+C:\Users\IT STORE\Downloads\.net projects\sorting numbers game\sorting numbers game\bin\Debug\sorting numbers game.exe
+C:\Users\IT STORE\Downloads\.net projects\sorting numbers game\sorting numbers game\bin\Debug\sorting numbers game.pdb
+C:\Users\IT STORE\Downloads\.net projects\sorting numbers game\sorting numbers game\obj\Debug\sorting numbers game.csproj.AssemblyReference.cache
+C:\Users\IT STORE\Downloads\.net projects\sorting numbers game\sorting numbers game\obj\Debug\sorting_numbers_game.Form1.resources
+C:\Users\IT STORE\Downloads\.net projects\sorting numbers game\sorting numbers game\obj\Debug\sorting_numbers_game.Properties.Resources.resources
+C:\Users\IT STORE\Downloads\.net projects\sorting numbers game\sorting numbers game\obj\Debug\sorting numbers game.csproj.GenerateResource.cache
+C:\Users\IT STORE\Downloads\.net projects\sorting numbers game\sorting numbers game\obj\Debug\sorting numbers game.csproj.CoreCompileInputs.cache
+C:\Users\IT STORE\Downloads\.net projects\sorting numbers game\sorting numbers game\obj\Debug\sorting numbers game.exe
+C:\Users\IT STORE\Downloads\.net projects\sorting numbers game\sorting numbers game\obj\Debug\sorting numbers game.pdb
